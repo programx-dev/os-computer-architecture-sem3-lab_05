@@ -1,0 +1,54 @@
+execve("./linked", ["./linked"], 0x7ffe98efccf8 /* 22 vars */) = 0
+brk(NULL)                               = 0x600e68f5f000
+mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x785a67733000
+readlinkat(AT_FDCWD</home/pc/dev/mai/os-computer-architecture-sem3/lab_05/build>, "/proc/self/exe", "/home/pc/dev/mai/os-computer-arc"..., 4096) = 66
+access("/etc/ld.so.preload", R_OK)      = -1 ENOENT (No such file or directory)
+openat(AT_FDCWD</home/pc/dev/mai/os-computer-architecture-sem3/lab_05/build>, "/home/pc/dev/mai/os-computer-architecture-sem3/lab_05/build/glibc-hwcaps/x86-64-v3/libimpl1.so", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD</home/pc/dev/mai/os-computer-architecture-sem3/lab_05/build>, "/home/pc/dev/mai/os-computer-architecture-sem3/lab_05/build/glibc-hwcaps/x86-64-v3/", 0x7ffd7e75c030, 0) = -1 ENOENT (No such file or directory)
+openat(AT_FDCWD</home/pc/dev/mai/os-computer-architecture-sem3/lab_05/build>, "/home/pc/dev/mai/os-computer-architecture-sem3/lab_05/build/glibc-hwcaps/x86-64-v2/libimpl1.so", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+newfstatat(AT_FDCWD</home/pc/dev/mai/os-computer-architecture-sem3/lab_05/build>, "/home/pc/dev/mai/os-computer-architecture-sem3/lab_05/build/glibc-hwcaps/x86-64-v2/", 0x7ffd7e75c030, 0) = -1 ENOENT (No such file or directory)
+openat(AT_FDCWD</home/pc/dev/mai/os-computer-architecture-sem3/lab_05/build>, "/home/pc/dev/mai/os-computer-architecture-sem3/lab_05/build/libimpl1.so", O_RDONLY|O_CLOEXEC) = 3</home/pc/dev/mai/os-computer-architecture-sem3/lab_05/build/libimpl1.so>
+read(3</home/pc/dev/mai/os-computer-architecture-sem3/lab_05/build/libimpl1.so>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+fstat(3</home/pc/dev/mai/os-computer-architecture-sem3/lab_05/build/libimpl1.so>, {st_mode=S_IFREG|0755, st_size=15264, ...}) = 0
+mmap(NULL, 16400, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</home/pc/dev/mai/os-computer-architecture-sem3/lab_05/build/libimpl1.so>, 0) = 0x785a6772e000
+mmap(0x785a6772f000, 4096, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</home/pc/dev/mai/os-computer-architecture-sem3/lab_05/build/libimpl1.so>, 0x1000) = 0x785a6772f000
+mmap(0x785a67730000, 4096, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</home/pc/dev/mai/os-computer-architecture-sem3/lab_05/build/libimpl1.so>, 0x2000) = 0x785a67730000
+mmap(0x785a67731000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</home/pc/dev/mai/os-computer-architecture-sem3/lab_05/build/libimpl1.so>, 0x2000) = 0x785a67731000
+close(3</home/pc/dev/mai/os-computer-architecture-sem3/lab_05/build/libimpl1.so>) = 0
+openat(AT_FDCWD</home/pc/dev/mai/os-computer-architecture-sem3/lab_05/build>, "/home/pc/dev/mai/os-computer-architecture-sem3/lab_05/build/libc.so.6", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+openat(AT_FDCWD</home/pc/dev/mai/os-computer-architecture-sem3/lab_05/build>, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3</etc/ld.so.cache>
+fstat(3</etc/ld.so.cache>, {st_mode=S_IFREG|0644, st_size=32708, ...}) = 0
+mmap(NULL, 32708, PROT_READ, MAP_PRIVATE, 3</etc/ld.so.cache>, 0) = 0x785a67726000
+close(3</etc/ld.so.cache>)              = 0
+openat(AT_FDCWD</home/pc/dev/mai/os-computer-architecture-sem3/lab_05/build>, "/lib/x86_64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC) = 3</usr/lib/x86_64-linux-gnu/libc.so.6>
+read(3</usr/lib/x86_64-linux-gnu/libc.so.6>, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\220\243\2\0\0\0\0\0"..., 832) = 832
+pread64(3</usr/lib/x86_64-linux-gnu/libc.so.6>, "\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0"..., 784, 64) = 784
+fstat(3</usr/lib/x86_64-linux-gnu/libc.so.6>, {st_mode=S_IFREG|0755, st_size=2129424, ...}) = 0
+pread64(3</usr/lib/x86_64-linux-gnu/libc.so.6>, "\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0"..., 784, 64) = 784
+mmap(NULL, 2174352, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/x86_64-linux-gnu/libc.so.6>, 0) = 0x785a67400000
+mmap(0x785a67428000, 1609728, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/x86_64-linux-gnu/libc.so.6>, 0x28000) = 0x785a67428000
+mmap(0x785a675b1000, 323584, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/x86_64-linux-gnu/libc.so.6>, 0x1b1000) = 0x785a675b1000
+mmap(0x785a67600000, 24576, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/x86_64-linux-gnu/libc.so.6>, 0x1ff000) = 0x785a67600000
+mmap(0x785a67606000, 52624, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0x785a67606000
+close(3</usr/lib/x86_64-linux-gnu/libc.so.6>) = 0
+mmap(NULL, 12288, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x785a67723000
+arch_prctl(ARCH_SET_FS, 0x785a67723740) = 0
+set_tid_address(0x785a67723a10)         = 42470
+set_robust_list(0x785a67723a20, 24)     = 0
+rseq(0x785a67724060, 0x20, 0, 0x53053053) = 0
+mprotect(0x785a67600000, 16384, PROT_READ) = 0
+mprotect(0x785a67731000, 4096, PROT_READ) = 0
+mprotect(0x600e43f4c000, 4096, PROT_READ) = 0
+mprotect(0x785a67773000, 8192, PROT_READ) = 0
+prlimit64(0, RLIMIT_STACK, NULL, {rlim_cur=8192*1024, rlim_max=RLIM64_INFINITY}) = 0
+munmap(0x785a67726000, 32708)           = 0
+fstat(1<pipe:[735011]>, {st_mode=S_IFIFO|0600, st_size=0, ...}) = 0
+getrandom("\xb6\xda\x13\xe4\xa3\x30\x8f\x6c", 8, GRND_NONBLOCK) = 8
+brk(NULL)                               = 0x600e68f5f000
+brk(0x600e68f80000)                     = 0x600e68f80000
+fstat(0<pipe:[735010]>, {st_mode=S_IFIFO|0600, st_size=0, ...}) = 0
+read(0<pipe:[735010]>, "1 18 24\n2 4 8 3 -1 3\n", 4096) = 21
+read(0<pipe:[735010]>, "", 4096)        = 0
+write(1<pipe:[735011]>, "Commands: 1 - gcd, 2 - sort arra"..., 60) = 60
+exit_group(0)                           = ?
++++ exited with 0 +++
